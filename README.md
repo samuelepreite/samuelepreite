@@ -15,7 +15,7 @@
 
 ### 🧭 About me
 
-- 🎓 Finishing my **B.Sc. in Mechanical Engineering** at the **Politecnico di Bari** (expected Dec 2026), with an experimental thesis at **CNR–STIIMA** on SEM characterization of recycled permanent magnets.
+- 🎓 Finishing my **B.Sc. in Mechanical Engineering** at the **Politecnico di Bari** (graduating Dec 14, 2026), with an experimental thesis at **CNR–STIIMA** on SEM characterization of recycled permanent magnets.
 - 💻 Alongside my studies, I'm building a hands-on profile as a **backend developer**, working with **Python, Go and SQL**.
 - 🚀 I designed and launched **[PoliPro](https://polipro.net)**, a study platform for engineering students with 200+ registered users.
 - 🏭 Five years of operations management in my family's food-production business taught me to work under real constraints: deadlines, quality, people.
@@ -34,7 +34,6 @@
 - ✅ Exercises with **instant correction** and error diagnosis (unit, concept, procedure, calculation)
 - 🧠 **Active recall** and **spaced repetition**
 - 📝 Exam simulators (written, pre-oral, oral)
-- 💳 Freemium model with online payments
 
 <p>
   <a href="https://polipro.net"><img src="https://img.shields.io/badge/Visit-polipro.net-0f766e?style=flat-square" alt="Visit PoliPro"></a>
@@ -47,9 +46,6 @@
 **Backend & data**
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/REST%20APIs-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white" alt="REST APIs">
 </p>
 
 **Tools**
@@ -78,12 +74,20 @@
 **Boot.dev — Introduction to Python** · Nov 2026<br>
 <sub>Programming fundamentals · Functions & scope · Testing & debugging · Conditionals & loops · Lists · Dictionaries · Sets · Error handling</sub>
 
+<br><br>
+
+<a href="https://www.boot.dev/certificates/fab28c2b-2387-4395-8bd7-1527aa34a937">
+  <img src="https://api.boot.dev/v1/static/certificate/fab28c2b-2387-4395-8bd7-1527aa34a937" alt="Boot.dev Learn Linux certificate" width="480">
+</a>
+
+**Boot.dev — Learn Linux** · Dec 2026<br>
+<sub>Terminals & shells · Filesystems & permissions · Standard I/O & pipes · Processes & environment variables · Package management</sub>
+
 ---
 
 ### 🎯 Currently
 
 - 🔨 Growing **PoliPro** into a complete study platform
 - 📖 Following the **Boot.dev backend developer path** (Python → Go → SQL → HTTP servers)
-- 🎓 Wrapping up my Mechanical Engineering degree
 
 <p align="center"><i>Open to backend and engineering opportunities. Feel free to reach out!</i></p>
