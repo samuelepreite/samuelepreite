@@ -83,6 +83,15 @@
 **Boot.dev — Learn Linux** · Dec 2026<br>
 <sub>Terminals & shells · Filesystems & permissions · Standard I/O & pipes · Processes & environment variables · Package management</sub>
 
+<br><br>
+
+<a href="https://www.boot.dev/certificates/ae1ec6b7-7bb2-40e9-bd97-2921358d816e">
+  <img src="https://api.boot.dev/v1/static/certificate/ae1ec6b7-7bb2-40e9-bd97-2921358d816e" alt="Boot.dev Build a BookBot in Python certificate" width="480">
+</a>
+
+**Boot.dev — Build a BookBot in Python** · Dec 2026<br>
+<sub>Local dev environment · CLI arguments & sys.argv · File I/O · Text processing & character frequency analysis · Modular Python projects</sub>
+
 ---
 
 ### 🎯 Currently
