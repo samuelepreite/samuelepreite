@@ -92,6 +92,15 @@
 **Boot.dev — Build a BookBot in Python** · Dec 2026<br>
 <sub>Local dev environment · CLI arguments & sys.argv · File I/O · Text processing & character frequency analysis · Modular Python projects</sub>
 
+<br><br>
+
+<a href="https://www.boot.dev/certificates/ab082533-44ca-42d8-9368-b165d9de586b">
+  <img src="https://api.boot.dev/v1/static/certificate/ab082533-44ca-42d8-9368-b165d9de586b" alt="Boot.dev Learn Git certificate" width="480">
+</a>
+
+**Boot.dev — Learn Git** · Dec 2026<br>
+<sub>Repositories & commits · Branching & merging · Rebasing & conflict resolution · Remote workflows & GitHub · History inspection & reverting</sub>
+
 ---
 
 ### 🎯 Currently
